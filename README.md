@@ -27,14 +27,14 @@ Each step is built on its own branch and merged through a pull request.
 
 | Step | What I do | Branch | Status |
 | --- | --- | --- | --- |
-| 1 · Migrate legacy code | Copy the legacy query into `models/legacy/` and a working copy into `models/marts/` | `step-1-migrate-legacy` | ⬜ To do |
-| 2 · Implement sources | Declare `jaffle_shop` and `stripe` sources, replace the 6 hard-coded tables | `step-2-sources` | ⬜ To do |
-| 3 · Choose a strategy | Refactor alongside the legacy model (no new code) | – | ⬜ To do |
-| 4 · CTE groupings and cleanup | Lowercase, formatting, import/logical/final CTEs, window functions | `step-4-cte-groupings` | ⬜ To do |
-| 5a · Staging models | `stg_jaffle_shop__customers`, `stg_jaffle_shop__orders`, `stg_stripe__payment` | `step-5a-staging` | ⬜ To do |
-| 5b · Intermediate model | `int_orders`: payments aggregated per order, filters moved upstream | `step-5b-intermediate` | ⬜ To do |
-| 5c · Final model | `int_customers` and a clean `fct_customer_orders` | `step-5c-final-model` | ⬜ To do |
-| 6 · Audit | `audit_helper` row counts and column comparison, every difference explained | `step-6-audit` | ⬜ To do |
+| 2 · Migrate legacy code | Copy the legacy query into `models/legacy/` and a working copy into `models/marts/` | `step-1-migrate-legacy` | ⬜ To do |
+| 3 · Implement sources | Declare `jaffle_shop` and `stripe` sources, replace the 6 hard-coded tables | `step-2-sources` | ⬜ To do |
+| 4 · Choose a strategy | Refactor alongside the legacy model (no new code) | – | ⬜ To do |
+| 5 · CTE groupings and cleanup | Lowercase, formatting, import/logical/final CTEs, window functions | `step-4-cte-groupings` | ⬜ To do |
+| 6 · Staging models | `stg_jaffle_shop__customers`, `stg_jaffle_shop__orders`, `stg_stripe__payment` | `step-5a-staging` | ⬜ To do |
+| 7 · Intermediate model | `int_orders`: payments aggregated per order, filters moved upstream | `step-5b-intermediate` | ⬜ To do |
+| 8 · Final model | `int_customers` and a clean `fct_customer_orders` | `step-5c-final-model` | ⬜ To do |
+| 9 · Audit | `audit_helper` row counts and column comparison, every difference explained | `step-6-audit` | ⬜ To do |
 
 ## 🗂️ Target structure
 
