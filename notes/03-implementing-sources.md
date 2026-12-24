@@ -5,6 +5,7 @@
 - `models/staging/jaffle_shop/_scr_jaffle_shop.yml`: source `jaffle_shop` with tables `customers` and `orders` 
 - `models/staging/stripe/_scr_stripe.yml`: source `stripe` with table `payment`
 - `models/marts/fct_customer_orders.sql`: every hard-coded `raw.` table replaced with `source()`
+
 | Before | After|
 |---|---|
 | `raw.jaffle_shop.orders` | `{{source('jaffle_shop','orders')}}` |
